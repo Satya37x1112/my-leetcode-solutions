@@ -9,7 +9,7 @@ https://leetcode.com/problems/missing-number/
 
 Runtime: 0 ms
 
-Memory: 21.7 MB
+Memory: 21.9 MB
 
 Topics: Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting
 
