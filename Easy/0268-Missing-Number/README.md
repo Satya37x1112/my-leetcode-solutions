@@ -7,9 +7,9 @@ Language: C++
 Problem:
 https://leetcode.com/problems/missing-number/
 
-Runtime: 0 ms
+Runtime: 23 ms
 
-Memory: 21.9 MB
+Memory: 28 MB
 
 Topics: Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting
 
