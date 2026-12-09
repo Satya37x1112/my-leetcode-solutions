@@ -1,16 +1,19 @@
 class Solution {
-private:
-      int sum(int n){
-        return (n*(n+1))/2;
-      }
 public:
     int missingNumber(vector<int>& nums) {
-        int actualsum = sum(nums.size());
-        int resultsum = 0;
+        unordered_map <int,int> mpp;
         for(int i = 0; i < nums.size(); i++)
         {
-            resultsum += nums[i];
+            mpp[nums[i]]++;
         }
-        return actualsum - resultsum;
+        int result;
+        for(int i = 0; i <= nums.size(); i++)
+        {
+            if(mpp[i] == 0)
+            {
+                return i;
+            }
+        }
+        return -1;
     }
 };
