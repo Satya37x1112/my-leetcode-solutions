@@ -2,14 +2,14 @@
 
 Difficulty: Easy
 
-Language: Python
+Language: C++
 
 Problem:
 https://leetcode.com/problems/valid-palindrome/
 
-Runtime: 144 ms
+Runtime: 2 ms
 
-Memory: 16.4 MB
+Memory: 10.8 MB
 
 Topics: Two Pointers, String
 
